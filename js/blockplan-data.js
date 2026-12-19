@@ -96,7 +96,7 @@ const propertyData = {
     region: "River views",
     description: "Timber deck built out over the river, connected to the paved area by the retaining-wall gate and six steps down to the pontoon.",
     photos: [
-      { file: "source_images/20240304_125451.jpg", caption: "River deck lunch" },
+      { file: "source_images/RiverDeck-20261219_082432.jpg", caption: "River deck" },
       { file: "source_images/20250303_153325.jpg", caption: "River deck and pontoon", note: "Tide rises up to 1.5m daily from the sea" }
     ],
     placeholder: false
@@ -409,8 +409,8 @@ const galleryPhotos = [
   { file: "source_images/20220819_182331.jpg", region: "River views", caption: "Sunset treescape" },
   { file: "source_images/20220819_182556.jpg", region: "River views", caption: "Bokor sunset" },
   { file: "source_images/20220819_182728.jpg", region: "River views", caption: "Bokor sunset" },
-  { file: "source_images/20220914_072638.jpg", region: "River views", caption: "River orchids" },
-  { file: "source_images/20240304_125451.jpg", region: "River views", caption: "River deck lunch" },
+  { file: "source_images/RiverDeck-20261219_082448.jpg", region: "River views", caption: "River deck" },
+  { file: "source_images/RiverDeck-20261219_082432.jpg", region: "River views", caption: "River deck" },
   { file: "source_images/20240629_173300.jpg", region: "River views", caption: "Swimming fun times from the floating pontoon" },
   // { file: "20260811_085227.mp4", region: "River views", caption: "Kayaking from the pontoon", type: "video" }, // disabled — see note above pontoon.videos
   { file: "source_images/IMG-20250215-WA0003.jpg", region: "River views", caption: "Kayaking under the canopy" },

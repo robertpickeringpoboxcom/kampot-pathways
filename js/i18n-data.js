@@ -411,7 +411,7 @@ const propertyTranslations = {
       region: "ទេសភាពទន្លេ",
       description: "ខ្សែក្រាលឈើលាតសន្ធឹងទៅលើទន្លេ ភ្ជាប់ជាមួយផ្ទាំងក្រាលថ្មតាមរយៈទ្វារជញ្ជាំងទប់ដី និងជណ្តើរប្រាំមួយជាន់ចុះទៅអាងបណ្តែតទឹក។",
       photos: {
-        "source_images/20240304_125451.jpg": "អាហារថ្ងៃត្រង់នៅខ្សែក្រាលឈើមាត់ទន្លេ",
+        "source_images/RiverDeck-20261219_082432.jpg": "ខ្សែក្រាលឈើមាត់ទន្លេ",
         "source_images/20250303_153325.jpg": "ខ្សែក្រាលឈើ និងអាងបណ្តែតទឹក"
       },
       photoNotes: { "source_images/20250303_153325.jpg": "ទឹកឡើងចុះរហូតដល់ ១,៥ម៉ែត្រ ជារៀងរាល់ថ្ងៃ" }
@@ -636,7 +636,7 @@ const propertyTranslations = {
       region: "河景",
       description: "架设于河面之上的木质露台,经挡土墙闸门及六级台阶与浮动码头相连。",
       photos: {
-        "source_images/20240304_125451.jpg": "在临河露台用午餐",
+        "source_images/RiverDeck-20261219_082432.jpg": "临河露台",
         "source_images/20250303_153325.jpg": "临河露台与浮动码头"
       },
       photoNotes: { "source_images/20250303_153325.jpg": "潮汐每日可使水位上涨1.5米" }
@@ -842,8 +842,8 @@ const galleryTranslations = {
     "source_images/20220819_182331.jpg": { region: "ទេសភាពទន្លេ", caption: "ទេសភាពដើមឈើពេលថ្ងៃលិច" },
     "source_images/20220819_182556.jpg": { region: "ទេសភាពទន្លេ", caption: "ថ្ងៃលិចនៅបូកគោ" },
     "source_images/20220819_182728.jpg": { region: "ទេសភាពទន្លេ", caption: "ថ្ងៃលិចនៅបូកគោ" },
-    "source_images/20220914_072638.jpg": { region: "ទេសភាពទន្លេ", caption: "ផ្កាអរគីដេមាត់ទន្លេ" },
-    "source_images/20240304_125451.jpg": { region: "ទេសភាពទន្លេ", caption: "អាហារថ្ងៃត្រង់នៅខ្សែក្រាលឈើមាត់ទន្លេ" },
+    "source_images/RiverDeck-20261219_082448.jpg": { region: "ទេសភាពទន្លេ", caption: "ខ្សែក្រាលឈើមាត់ទន្លេ" },
+    "source_images/RiverDeck-20261219_082432.jpg": { region: "ទេសភាពទន្លេ", caption: "ខ្សែក្រាលឈើមាត់ទន្លេ" },
     "source_images/20240629_173300.jpg": { region: "ទេសភាពទន្លេ", caption: "ពេលវេលាសប្បាយហែលទឹកនៅអាងបណ្តែតទឹក" },
     "20260811_085227.mp4": { region: "ទេសភាពទន្លេ", caption: "ជិះទូក Kayak ពីអាងបណ្តែតទឹក" },
     "source_images/IMG-20250215-WA0003.jpg": { region: "ទេសភាពទន្លេ", caption: "ជិះទូក Kayak ក្រោមម្លប់ដើមឈើ" },
@@ -868,8 +868,8 @@ const galleryTranslations = {
     "source_images/20220819_182331.jpg": { region: "河景", caption: "夕阳树影" },
     "source_images/20220819_182556.jpg": { region: "河景", caption: "波哥日落" },
     "source_images/20220819_182728.jpg": { region: "河景", caption: "波哥日落" },
-    "source_images/20220914_072638.jpg": { region: "河景", caption: "河边兰花" },
-    "source_images/20240304_125451.jpg": { region: "河景", caption: "在临河露台用午餐" },
+    "source_images/RiverDeck-20261219_082448.jpg": { region: "河景", caption: "临河露台" },
+    "source_images/RiverDeck-20261219_082432.jpg": { region: "河景", caption: "临河露台" },
     "source_images/20240629_173300.jpg": { region: "河景", caption: "在浮动码头畅游的欢乐时光" },
     "20260811_085227.mp4": { region: "河景", caption: "从码头出发划皮划艇" },
     "source_images/IMG-20250215-WA0003.jpg": { region: "河景", caption: "在树荫下划皮划艇" },
